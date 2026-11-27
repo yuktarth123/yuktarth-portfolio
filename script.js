@@ -1,4 +1,4 @@
-// Toggle to bring back "Why this way" on the four project cards (VARMS is unaffected)
+// Toggle to bring back "Why this way" on the five project cards (VARMS is unaffected)
 const SHOW_PROJECT_WHY = false;
 
 // ---------- Helpers ----------
