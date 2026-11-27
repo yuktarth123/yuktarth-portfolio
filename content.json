@@ -19,7 +19,7 @@
   },
   "about": {
     "kicker": "About",
-    "title": "I believe the fastest way to validate\nan idea is to get close to the problem. Then build.",
+    "title": "I believe the fastest way to validate an idea is to get close to the problem. Then build.",
     "text": "I'm a Product Manager currently leading **CLMS**, ConveGenius's content and learning management platform, after two-plus years scaling SwiftChat's AI chatbots to 15M+ students. Outside of work, I design and ship my own products solo, from live-sale marketplaces to classroom games.",
     "stats": [
       { "count": 6, "suffix": "+", "label": "years in product" },
