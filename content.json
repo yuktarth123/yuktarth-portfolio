@@ -154,6 +154,21 @@
       "description": "A room-service ordering tool built for the homestay I lived at, after one too many phone calls and WhatsApp messages to the owner just to order food. Guests pick their room, browse the menu, and the order gets formatted and sent straight to the kitchen over WhatsApp.",
       "chips": ["Room-based menu", "Cart & instructions", "WhatsApp handoff"],
       "why": "Built after typing out the same WhatsApp message one too many times just to order coffee during a stay, wanting to cut that friction on both sides. Deliberately skipped payments and accounts, since the goal was saving time, not building a transaction platform. Adopted for day-to-day use at the homestay."
+    },
+    {
+      "url": "https://staysherpa.yuktarthnagar.com/",
+      "screenshot": "images/staysherpa.jpg",
+      "screenshotAlt": "StaySherpa homepage: Your nights are available. Let's get them booked.",
+      "browserUrl": "staysherpa.yuktarthnagar.com",
+      "tag": "Social · Hospitality",
+      "title": "StaySherpa · Buffer Commit 2026",
+      "description": "Built for the Buffer Commit 2026 contest. StaySherpa helps Airbnb and homestay hosts turn empty nights into bookings: it reads their calendar, finds runs of available nights, writes a ready caption per channel, and schedules the post through the Buffer API.",
+      "chips": [
+        "Calendar-aware",
+        "Auto-written captions",
+        "Buffer scheduling"
+      ],
+      "why": "Hosts know which nights are empty but rarely have time to market them. StaySherpa asks one question (which of my nights are still available, and what should I post to get them booked?) and goes from available nights to a scheduled, on-brand post in under 60 seconds. It ranks runs of two or more nights in the next 60 days, putting long weekends, festivals and peak season first, and if the dates get booked later, the scheduled post cancels itself and the host gets a notice."
     }
   ],
   "skills": {
